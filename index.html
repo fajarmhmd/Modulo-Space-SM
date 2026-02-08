@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Modulo Space</title>
+    <link rel="icon" type="image/png" href="./asset/produk/logo-ms.png" style="width: 32px; height: 32px; ">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header class="navbar-container">
+        <div class="navbar-left">
+            <a href="#home" class="logo">
+                <img src="./asset/produk/logo-ms.png" alt="Logo Modulo Space">
+                <span class="namems"><img src="./asset/produk/name-ms.png" alt="Logo Modulo Space"></span>
+            </a>
+        </div>
+        <div class="navbar-center">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Cari produk...">
+                <button type="submit" aria-label="Cari" id="searchButton">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+        <div class="navbar-right">
+        </a>
+        <a href="#" class="icon-link" aria-label="Profil Pengguna" id="userIconLink">
+            <i class="fas fa-user"></i>
+            <a href="#cart" class="icon-link cart-icon" aria-label="Keranjang Belanja">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="content-container" id="mainContent">
+        <!-- Content will be dynamically loaded here by JavaScript -->
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>Temukan Kami</h3>
+                <p>Belanja Online Furniture Dengan Kualitas Terbaik Dengan Harga Terjangkau</p><br>
+                <p>#SahabatRamahRumahmu</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <!-- <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a> -->
+                    <a href="https://maps.app.goo.gl/k2KkXvZpRNTQAd6K7" aria-label="Maps"><i class="fas fa-map-marker-alt"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Jasa Pengiriman</h3>
+                <div class="payment-shipping-logos">
+                    <img src="./asset/payment/gosend.png" alt="Logo GoSend">
+                    <img src="./asset/payment/jne.png" alt="Logo JNE">
+                    <img src="./asset/payment/footer-jnt.png" alt="JNT">
+                    <img src="./asset/payment/Lalamove.png" alt="Lalamove">
+                    <img src="./asset/payment/jntcargo.png" alt="JNT Cargo">
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Metode Pembayaran</h3>
+                <div class="payment-shipping-logos">
+                    <img src="./asset/payment/logo-bca.png" alt="BCA">
+                    <img src="./asset/payment/bank-transfer.png" alt="bank-transfer">
+                    <img src="./asset/payment/atm-bersama.png" alt="ATM Bersama">
+                    <img src="./asset/payment/gopay.png" alt="gopay">
+                    <img src="./asset/payment/ovo.png" alt="OVO">
+                    <img src="./asset/payment/logo-bri.png" alt="BRI">
+                    <img src="./asset/payment/logo-cimb.png" alt="CIMB Niaga">
+                    <img src="./asset/payment/logo-bni.png" alt="BNI">
+                </div>
+            </div>
+            <div class="footer-grid-second-row">
+                <div class="footer-column">
+                    <h3>Hubungi Kami</h3>
+                    <!-- <p class="contact-info"><i class="fas fa-map-marker-alt"></i> Lokasi Workshop: JL Cibunar Koko RT06/RW01</p> -->
+                    <p class="contact-info"><i class="fas fa-clock"></i> Jam Operasional: Senin-Minggu (08:00-21:00)</p>
+                    <p class="contact-info"><i class="fab fa-whatsapp"></i> WA: <a href="https://wa.me/6285814439183" target="_blank">+62858-1443-9183</a></p>
+                    <p class="contact-info"><i class="fas fa-envelope"></i> CS: <a href="mailto:modulospaceidn@gmail.com">modulospaceidn@gmail.com</a></p>
+                </div>
+                <div class="footer-column">
+                    <h3>Modulo Space</h3>
+                    <ul>
+                        <li><a href="https://wa.me/6285814439183">Tentang Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan Layanan</h3>
+                    <ul>
+                        <li><a href="https://wa.me/6285814439183" id="userIconLink">Cara Belanja</a></li>
+                        <li><a href="https://wa.me/6285814439183">Cara Pembayaran</a></li>
+                        <li><a href="https://wa.me/6285814439183">Jasa Bongkar Pasang</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Modulo Space. Hak Cipta.
+        </div>
+    </footer>
+
+    <!-- Message Box for notifications -->
+    <div id="messageBox" class="message-box"></div>
+
+    <!-- Confirmation Dialog -->
+    <div id="confirmationDialog" class="confirmation-dialog">
+        <p id="confirmationMessage"></p>
+        <div class="confirmation-dialog-buttons">
+            <button class="confirm-yes" id="confirmYes">Ya</button>
+            <button class="confirm-no" id="confirmNo">Tidak</button>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div id="lottie-animation-container"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.10.0/lottie.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
